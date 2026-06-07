@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Amiri:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif", ui-serif, Georgia, serif;
+  --font-arabic: "Amiri", "Noto Naskh Arabic", serif;
+
+  --color-surface-container: #edeeef;
+  --color-on-tertiary-container: #ea9e93;
+  --color-secondary-container: #62fae3;
+  --color-surface-variant: #e1e3e4;
+  --color-on-tertiary: #ffffff;
+  --color-surface: #f8f9fa;
+  --color-background-custom: #f8f9fa;
+  --color-tertiary-custom: #4f1f19;
+  --color-outline-custom: #707974;
+  --color-on-tertiary-fixed-variant: #6e372f;
+  --color-secondary-fixed-dim: #3cddc7;
+  --color-error: #ba1a1a;
+  --color-inverse-surface: #2e3132;
+  --color-primary-fixed-dim: #95d3ba;
+  --color-primary: #003527;
+  --color-tertiary-fixed: #ffdad5;
+  --color-surface-container-low: #f3f4f5;
+  --color-on-secondary-fixed-variant: #005047;
+  --color-primary-container: #064e3b;
+  --color-surface-dim: #d9dadb;
+  --color-surface-tint: #2b6954;
+  --color-on-primary-container: #80bea6;
+  --color-on-background: #191c1d;
+  --color-inverse-primary: #95d3ba;
+  --color-tertiary-fixed-dim: #ffb4a9;
+  --color-inverse-on-surface: #f0f1f2;
+  --color-on-surface: #191c1d;
+  --color-on-secondary-container: #007165;
+  --color-on-secondary: #ffffff;
+  --color-on-tertiary-fixed: #380d08;
+  --color-surface-container-highest: #e1e3e4;
+  --color-surface-container-high: #e7e8e9;
+  --color-on-error: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-primary-fixed: #b0f0d6;
+  --color-on-primary: #ffffff;
+  --color-on-surface-variant: #404944;
+  --color-on-primary-fixed-variant: #0b513d;
+  --color-surface-bright: #f8f9fa;
+  --color-on-error-container: #93000a;
+  --color-error-container: #ffdad6;
+  --color-on-primary-fixed: #002117;
+  --color-secondary: #006b5f;
+  --color-tertiary-container: #6b342d;
+  --color-outline-variant: #bfc9c3;
+  --color-on-secondary-fixed: #00201c;
+  --color-secondary-fixed: #62fae3;
+}
+
+@layer utilities {
+  .arabic-script {
+    font-family: 'Amiri', serif;
+  }
+  .glass-nav {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .geometric-pattern {
+    background-color: #f8f9fa;
+    background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+  }
+}

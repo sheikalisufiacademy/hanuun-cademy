@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Hanuun Quran Academy",
+  "description": "A highly-polished professional online academy for learning the Holy Quran and Arabic, designed for Somali-speaking students worldwide with interactive courses, certifications, and high-quality course tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
